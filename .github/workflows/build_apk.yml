@@ -36,7 +36,7 @@ jobs:
 
       - name: Build APK with Buildozer
         run: |
-          export ANDROIDSDK="$HOME/.buildozer/android/platform/android-sdk"
+          export ANDROIDSDK="/usr/local/lib/android/sdk"
           export ANDROIDAPI=33
           export ANDROID_HOME="$ANDROIDSDK"
           export ANDROID_SDK_ROOT="$ANDROIDSDK"
