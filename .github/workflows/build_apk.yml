@@ -27,7 +27,7 @@ jobs:
         run: |
           pip install --upgrade pip
           pip install buildozer cython==0.29.36
-          python -c "import buildozer.targets.android as a, pathlib; p = pathlib.Path(a.__file__); p.write_text(p.read_text().replace('\"rc\" in', '\"rc\" in version or \"rc\" in'))"
+          python -c "import buildozer.targets.android as a, pathlib; p = pathlib.Path(a.__file__); p.write_text(p.read_text().replace('build-tools;%s', 'build-tools;34.0.0').replace('build-tools;{}', 'build-tools;34.0.0'))"
 
       - name: Build APK with Buildozer
         run: |
